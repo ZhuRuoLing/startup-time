@@ -1,3 +1,3 @@
 {
-  "startup_time.time": "Game startup took %.1f seconds"
+  "startup_time.time": "Game startup took %s seconds"
 }
