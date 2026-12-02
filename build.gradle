@@ -17,8 +17,8 @@ dependencies {
 	minecraft "com.mojang:minecraft:${project.minecraft_version}"
 
 	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
-	implementation fabricApi.module("fabric-api-base", project.fabric_api_version)
-	implementation fabricApi.module("fabric-resource-loader-v1", project.fabric_api_version)
+	implementation include(fabricApi.module("fabric-api-base", project.fabric_api_version))
+	implementation include(fabricApi.module("fabric-resource-loader-v1", project.fabric_api_version))
 }
 
 processResources {
