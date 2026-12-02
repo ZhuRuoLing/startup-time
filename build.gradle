@@ -1,5 +1,5 @@
 plugins {
-	id 'net.fabricmc.fabric-loom' version '1.16-SNAPSHOT'
+	id 'net.fabricmc.fabric-loom' version "${loom_version}"
 	id 'maven-publish'
 }
 
@@ -22,7 +22,8 @@ dependencies {
 
 	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
 
-	implementation fabricApi.module("fabric-resource-loader-v0", "0.149.1+26.1.2")
+	implementation include(fabricApi.module("fabric-api-base", project.fabric_api_version))
+	implementation include(fabricApi.module("fabric-resource-loader-v1", project.fabric_api_version))
 }
 
 processResources {
