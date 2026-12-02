@@ -1,3 +1,3 @@
 {
-  "startup_time.time": "游戏启动用时: %.1f秒"
+  "startup_time.time": "游戏启动用时: %s秒"
 }
