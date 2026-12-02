@@ -18,13 +18,12 @@
           "icu.takeneko.startup_time.Mod"
 		]
 	},
-	"accessWidener": "aw.accesswidener",
 	"mixins": [
 		"startuptime.mixins.json"
 	],
 	"depends": {
-		"fabricloader": "*",
-		"minecraft": "~26.2",
+		"fabricloader": ">=${loader_version}",
+		"minecraft": "~${minecraft_version}",
 		"java": ">=25"
 	}
 }
